@@ -10,3 +10,9 @@ In short, the steps to localize the UI into a new language are as follows:
 
 1. Send the LocalizationFile.csv file to a team to be localized into the target language.
 2. The CSV column headers are defined in the second details link above.  Essentially, if the item isn't set to "None" in column C and has a value in the final column, it should be localized.  The final column is the value to localize.
+3. Once the file is localized and returned, build the DanceStudio solution in Release configuration.
+4. Open a command window and navigate to dancestudio/Source/Windows/DanceStudio/DanceStudio/bin/Release.
+5. Copy the localized CSV into this Release folder.
+6. Create a new folder for the language you want to generate a satellite DLL for (the satellite DLL will automatically be read by the application for the user's target OS language).  An example for Japanese would be "ja".
+7. Run the following from the command line: LocBaml.exe /generate en-US\DanceStudio.resources.dll /trans:LocalizationFile.csv /out:"<root enlistment path>\Source\Windows\DanceStudio\DanceStudio\bin\Release\ja" /cul:ja.  Replace the "ja"s with whatever language you're generating.
+8. The DLL that gets generated into ja can now be copied and packaged in when releasing the tool.
