@@ -3,3 +3,4 @@ Dance Studio was developed using the following tools:
 * GhostDoc for comment generation (http://submain.com/products/ghostdoc.aspx).
 * StyleCop 4.7 for coding guideline enforcement (http://stylecop.codeplex.com/).
 * Doxygen 1.8.8 for generating code documentation (http://www.stack.nl/~dimitri/doxygen/).
+* The _dancestudio/Source/Snippets_ folder contains snippets that can be used from Visual Studio.
