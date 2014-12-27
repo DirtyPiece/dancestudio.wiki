@@ -10,3 +10,4 @@ This page contains guidelines when developing for the Dance Studio project.
 
 For C++, there are some additional rules we adhere to when coding Dance Studio:
 * All error handling should be done via exceptions.  Whenever possible, use the standard libraries exception classes when throwing (http://msdn.microsoft.com/en-us/library/t65b74ad.aspx).  If you need to throw a custom exception, make it derive from std::exception.
+* Always lean on the side of making the code more debuggable than compact.  For example, don't define macros for many lines of code - use methods.
