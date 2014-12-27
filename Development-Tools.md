@@ -3,5 +3,5 @@ Dance Studio was developed using the following tools:
 * GhostDoc for comment generation (http://submain.com/products/ghostdoc.aspx).
 * StyleCop 4.7 for coding guideline enforcement (http://stylecop.codeplex.com/).
 * Doxygen 1.8.8 for generating code documentation (http://www.stack.nl/~dimitri/doxygen/).
-* Python 2.7.9 for running the cpplint script at dancestudio/Build/Tools/CppLint for C++ coding standard compliance (https://www.python.org/downloads/).
+* Python 2.7.9 for running the cpplint script at dancestudio/Build/Tools/CppLint for C++ coding standard compliance (https://www.python.org/downloads/).  Note that there were minor modifications made to cpplint.py in order to support outputting warning messages that conform to the format Visual Studio expects.  This allows for easier fixing of C++ coding standard violations.
 * The _dancestudio/Source/Snippets_ folder contains snippets that can be used from Visual Studio.
