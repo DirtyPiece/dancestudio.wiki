@@ -7,3 +7,7 @@ The coded UI tests are functional end-to-end tests that drive the UI of the appl
 More details can be found here:
 
 http://msdn.microsoft.com/en-us/library/dd286726.aspx
+
+**DanceStudio.Core.UnitTests**
+
+Contains C++ unit tests for testing the functionality of the DanceStudio.Core library.
