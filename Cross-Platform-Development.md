@@ -1,6 +1,7 @@
 We've created a C++ project called DanceStudio.Core in the dancestudio/Source/Common folder.  This project contains the core functionality used by all platforms and contains a C public interface for that functionality.  The C interface can be found at _dancestudio/Source/Common/DanceStudio.Core/DanceStudio.Core.h_.  All functionality that needs to be surfaced to multiple platforms should go through this header file.
 
 The languages/projects used for each OS can be visualized like so:
+
 WPF (Windows) <- C++/CLI (Windows) <- C/C++ (Cross Platform) -> Swift (Mac)
 
 We create the extra C++/CLI wrapper on Windows to avoid PInvoking directly into C#, which requires a lot of marshaling code that is more easy to code in a C++/CLI project.  Calling C directly from Swift is pretty straightforward so there's no need for an Objective-C wrapper on Mac.
