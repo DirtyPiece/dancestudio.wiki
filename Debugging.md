@@ -1,0 +1,5 @@
+This page contains useful information when debugging the Dance Studio projects.
+
+**Windows**
+
+When debugging on Windows, it's easiest if you debug in mixed mode.  You can do this by going to _Tools->Options->Debugging->General_ and checking the Use Managed Compatibility Mode checkbox.  The Dance Studio XAML project is already configured to do native debugging in the _Properties->Debug->Enable native code debugging_ checkbox.
