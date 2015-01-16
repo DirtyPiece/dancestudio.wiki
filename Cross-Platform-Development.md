@@ -1,4 +1,4 @@
-We've created a C++ project called DanceStudio.Core in the dancestudio/Source/Common folder.  This project contains the core functionality used by all platforms and contains a C public interface for that functionality.  The C interface can be found at _dancestudio/Source/Common/DanceStudio.Core/DanceStudio.Core.h_.  All functionality that needs to be surfaced to multiple platforms should go through this header file.
+We've created a C++ project called DanceStudio.Core in the _dancestudio/Source/Common_ folder.  This project contains the core functionality used by all platforms and contains a C public interface for that functionality.  The C interface can be found at _dancestudio/Source/Common/DanceStudio.Core/DanceStudio.Core.h_.  All functionality that needs to be surfaced to multiple platforms should go through this header file.
 
 The languages/projects used for each OS can be visualized like so:
 
