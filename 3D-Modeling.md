@@ -1,0 +1,1 @@
+All 3D modeling is done using Blender.  You can find the source 3D model files at dancestudio/Content/Blender.
