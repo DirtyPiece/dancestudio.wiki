@@ -6,4 +6,4 @@ Dance Studio was developed using the following tools:
 * Python 2.7.9 for running the cpplint script at dancestudio/Build/Tools/CppLint for C++ coding standard compliance (https://www.python.org/downloads/).  Note that there were minor modifications made to cpplint.py in order to support outputting warning messages that conform to the format Visual Studio expects.  This allows for easier fixing of C++ coding standard violations.
 * The _dancestudio/Source/Snippets_ folder contains snippets that can be used from Visual Studio.
 * Inno Setup 5.5.5 (Unicode) for installing Dance Studio on Windows (http://www.innosetup.com/isinfo.php).
-* Blender 2.73 for creating 3D models.
+* Blender 2.73 for creating 3D models (http://www.blender.org/download/).
