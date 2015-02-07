@@ -7,3 +7,4 @@ Dance Studio was developed using the following tools:
 * The _dancestudio/Source/Snippets_ folder contains snippets that can be used from Visual Studio.
 * Inno Setup 5.5.5 (Unicode) for installing Dance Studio on Windows (http://www.innosetup.com/isinfo.php).
 * Blender 2.73 for creating 3D models (http://www.blender.org/download/).
+* Paint.NET for creating textures and images (http://www.getpaint.net/).
