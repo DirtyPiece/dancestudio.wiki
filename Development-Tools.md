@@ -9,3 +9,4 @@ Dance Studio was developed using the following tools:
 * Blender 2.73 for creating 3D models (http://www.blender.org/download/).
 * Paint.NET 3.5.10 for creating textures and images (http://www.getpaint.net/).
 * GIMP 2.8 for creating textures and images (http://www.gimp.org/downloads/).
+* HelpNDoc for creating the user documentation (http://www.helpndoc.com/download).
