@@ -1,4 +1,4 @@
-Dance Studio was developed using the following tools:
+Dance Studio was developed using the following tools and libraries:
 * Microsoft Visual Studio 2013 Ultimate - Update 4
 * GhostDoc for comment generation (http://submain.com/products/ghostdoc.aspx).
 * StyleCop 4.7 for coding guideline enforcement (http://stylecop.codeplex.com/).
@@ -10,3 +10,4 @@ Dance Studio was developed using the following tools:
 * Paint.NET 3.5.10 for creating textures and images (http://www.getpaint.net/).
 * GIMP 2.8 for creating textures and images (http://www.gimp.org/downloads/).
 * HelpNDoc for creating the user documentation (http://www.helpndoc.com/download).
+* RapidXML version 1.13 for C++ XML parsing (http://rapidxml.sourceforge.net/).
