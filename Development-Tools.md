@@ -11,3 +11,4 @@ Dance Studio was developed using the following tools and libraries:
 * GIMP 2.8 for creating textures and images (http://www.gimp.org/downloads/).
 * HelpNDoc for creating the user documentation (http://www.helpndoc.com/download).
 * RapidXML version 1.13 for C++ XML parsing (http://rapidxml.sourceforge.net/).
+* FMOD Low Level API 1.05 for loading and playback of audio files (OGG, MP3, etc.) (http://www.fmod.org/download/).
