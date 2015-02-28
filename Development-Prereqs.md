@@ -1,5 +1,5 @@
-You'll need to install the following in order to develop for Dance Studio.
+In order to set up your developer machine to code for Dance Studio, follow the prerequisite steps below.
 
 **Windows Development**
 
-Everything in the dancestudio/Prerequisites folder of the source tree.
+* Install everything in the dancestudio/Prerequisites folder of the source tree on your machine.
